@@ -1,0 +1,22 @@
+{
+  "name": "mobisquirt-wifi-emulator",
+  "version": "1.0.0",
+  "description": "TCP/IP WiFi emulator for Megasquirt ECU communication testing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "megasquirt",
+    "mobisquirt",
+    "ecu",
+    "emulator",
+    "tcp",
+    "wifi"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
